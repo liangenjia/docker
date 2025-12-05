@@ -1,0 +1,46 @@
+# Group entry (POSIX Group)
+dn: cn=posixadmins,ou=group,dc=example,dc=com
+objectClass: posixGroup
+gidNumber: 5001
+memberUid: ldapadmin
+
+dn: cn=posixoperators,ou=group,dc=example,dc=com
+objectClass: posixGroup
+gidNumber: 5002
+memberUid: ldapoperator
+
+dn: cn=posixusers,ou=group,dc=example,dc=com
+objectClass: posixGroup
+gidNumber: 5003
+memberUid: ldapuser
+
+dn: cn=posixoems,ou=group,dc=example,dc=com
+objectClass: posixGroup
+gidNumber: 5004
+memberUid: ldapoem
+
+dn: cn=posixnones,ou=group,dc=example,dc=com
+objectClass: posixGroup
+gidNumber: 5005
+memberUid: ldapnone
+
+# Group entry (Group of Names)
+dn: cn=admins,ou=group,dc=example,dc=com
+objectClass: GroupOfNames
+member: uid=ldapadmin,ou=people,dc=example,dc=com
+
+dn: cn=operators,ou=group,dc=example,dc=com
+objectClass: groupOfNames
+member: uid=ldapoperator,ou=people,dc=example,dc=com
+
+dn: cn=users,ou=group,dc=example,dc=com
+objectClass: groupOfNames
+member: uid=ldapuser,ou=people,dc=example,dc=com
+
+dn: cn=oems,ou=group,dc=example,dc=com
+objectClass: groupOfNames
+member: uid=ldapoem,ou=people,dc=example,dc=com
+
+dn: cn=nones,ou=group,dc=example,dc=com
+objectClass: groupOfNames
+member: uid=ldapnone,ou=people,dc=example,dc=com

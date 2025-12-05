@@ -1,0 +1,55 @@
+# User entry
+dn: uid=ldapadmin,ou=people,dc=example,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: Ldap Admin
+sn: Admin
+uidNumber: 10001
+gidNumber: 5001
+homeDirectory: /home/ldapadmin
+userPassword: ldapadmin
+
+dn: uid=ldapoperator,ou=people,dc=example,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: Ldap Operator
+sn: Operator
+uidNumber: 10002
+gidNumber: 5002
+homeDirectory: /home/ldapoperator
+userPassword: ldapoperator
+
+dn: uid=ldapuser,ou=people,dc=example,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: Ldap User
+sn: User
+uidNumber: 10003
+gidNumber: 5003
+homeDirectory: /home/ldapuser
+userPassword: ldapuser
+
+dn: uid=ldapoem,ou=people,dc=example,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: Ldap Oem
+sn: Oem
+uidNumber: 10004
+gidNumber: 5004
+homeDirectory: /home/ldapoem
+userPassword: ldapoem
+
+dn: uid=ldapnone,ou=people,dc=example,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: Ldap None
+sn: None
+uidNumber: 10005
+gidNumber: 5005
+homeDirectory: /home/ldapnone
+userPassword: ldapnone

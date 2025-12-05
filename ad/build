@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+
+# pull the latest base image
+docker pull alpine
+
+# switch to script folder
+pushd $(dirname $0)
+
+# build docker image
+docker build -t ad .
+
+# return to current folder
+popd

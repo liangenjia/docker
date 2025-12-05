@@ -1,0 +1,15 @@
+# Domain
+dn: dc=example,dc=com
+objectClass: top
+objectClass: domain
+dc: example
+
+# People
+dn: ou=people,dc=example,dc=com
+objectClass: organizationalUnit
+ou: people
+
+# Group
+dn: ou=group,dc=example,dc=com
+objectClass: organizationalUnit
+ou: group

@@ -1,0 +1,3 @@
+#!/usr/bin/env bash 
+
+docker run -it --rm --privileged -p 389:389 -p 636:636 --name ad ad

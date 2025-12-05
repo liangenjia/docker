@@ -1,0 +1,6 @@
+# dictionary.adtest
+VENDOR ADTest 58
+# Standard attribute
+BEGIN-VENDOR ADTest
+ATTRIBUTE ADTest-group 1 string
+END-VENDOR ADTest
